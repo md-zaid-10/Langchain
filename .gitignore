@@ -36,3 +36,6 @@ faiss_index/
 # Build / dist
 build/
 dist/
+
+# graphify output
+graphify-out/
