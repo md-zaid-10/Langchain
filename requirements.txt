@@ -17,3 +17,4 @@ chromadb
 langchain_chroma
 langchain-groq
 langchain-classic
+streamlit
